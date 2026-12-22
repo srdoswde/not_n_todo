@@ -3,6 +3,7 @@
 ![Working](https://img.shields.io/badge/working-green?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/open%20for%20pulls-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![edX](https://img.shields.io/badge/edX-%2302262B.svg?style=for-the-badge&logo=edX&logoColor=white)
+[![AI:0 ZERO](https://img.shields.io/badge/AI-ZERO-grey?style=for-the-badge&logoSize=auto&labelColor=13171f)](https://0rwx.com)
 
 ![main menu/commands of the program](https://github.com/vldfrts/not_n_todo/assets/172185952/ad91cace-c0e5-44f8-915c-397a315e7056)
 
@@ -209,7 +210,9 @@ If the user input for functions is not within the lists of commands, it will rai
  except ValueError:
     print("Invalid function!")
  ```
-
-
+ 
+> [!NOTE]
+>
+> | [AI:0](http://0rwx.com) | AI:0 All features and code are written by hand with no assistance from any AI system or harness.
 
 
