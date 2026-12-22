@@ -213,6 +213,7 @@ If the user input for functions is not within the lists of commands, it will rai
  
 > [!NOTE]
 >
-> | [AI:0](http://0rwx.com) | AI:0 All features and code are written by hand with no assistance from any AI system or harness.
+> | [AI:0](http://0rwx.com) | AI:0 All features and code are written by hand with no assistance from any AI system or harness. |
+> ------------------------------------------------------------------------------------------------------------------------------
 
 
